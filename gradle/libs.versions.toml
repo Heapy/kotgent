@@ -1,6 +1,6 @@
 [versions]
 # ktc-plugins begin sqldelight versions
-ktc-sqldelight-sqldelight = "2.3.2"
+ktc-sqldelight-sqldelight = "2.4.1"
 # ktc-plugins end sqldelight versions
 coroutines = "1.11.0"
 komok = "1.2.0"

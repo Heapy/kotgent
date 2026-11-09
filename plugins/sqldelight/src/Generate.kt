@@ -48,6 +48,7 @@ fun generateDatabase(
         rootDirectory = sqRoot,
         generateAsync = false,
         expandSelectStar = true,
+        codegenExcludedColumns = emptySet(),
     )
 
     // The dialect artifact registers its implementation through ServiceLoader.
@@ -92,4 +93,5 @@ private data class DatabaseProperties(
     override val rootDirectory: File,
     override val generateAsync: Boolean,
     override val expandSelectStar: Boolean,
+    override val codegenExcludedColumns: Set<String>,
 ) : SqlDelightDatabaseProperties

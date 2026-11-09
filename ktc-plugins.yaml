@@ -3,5 +3,5 @@ plugins:
   'sqldelight':
     repository: 'Heapy/ktc-sqldelight'
     ref:
-      commit: '6b016567802f6db11981dd80f1f6298cfb737499'
+      commit: '195ce0e678ac093aebc62bfe482b6d88d6f2ad72'
     mode: vendored

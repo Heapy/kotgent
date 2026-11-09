@@ -17,6 +17,7 @@ package app.cash.sqldelight.core
 
 // Vendored from SQLDelight 2.3.2's Gradle plugin. The optimistic-lock annotator is omitted because
 // it is not available in the Gradle-free core artifact used here.
+// Updated for the SQLDelight 2.4.1 project service contract.
 
 import app.cash.sqldelight.core.compiler.SqlDelightCompiler
 import app.cash.sqldelight.core.lang.DatabaseFileType
@@ -97,6 +98,8 @@ class SqlDelightEnvironment(
   override var generateAsync: Boolean = properties.generateAsync
 
   override var expandSelectStar: Boolean = properties.expandSelectStar
+
+  override var codegenExcludedColumns: Set<String> = properties.codegenExcludedColumns
 
   override fun module(vFile: VirtualFile) = module
 

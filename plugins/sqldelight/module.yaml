@@ -5,10 +5,10 @@ pluginInfo:
   settingsClass: io.heapy.ktc.plugins.sqldelight.SqlDelightSettings
 
 dependencies:
-  - 'app.cash.sqldelight:core:2.3.2'
-  - 'app.cash.sqldelight:compiler-env:2.3.2'
-  - 'app.cash.sqldelight:sqlite-3-38-dialect:2.3.2'
-  - 'app.cash.sql-psi:environment:0.7.3'
+  - 'app.cash.sqldelight:core:2.4.1'
+  - 'app.cash.sqldelight:compiler-env:2.4.1'
+  - 'app.cash.sqldelight:sqlite-3-38-dialect:2.4.1'
+  - 'dev.lysine.sql-psi:environment:0.8.1'
 
 settings:
   kotlin:
