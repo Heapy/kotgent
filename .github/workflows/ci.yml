@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Verify installed build plugins
-        uses: Heapy/setup-ktc-plugins@5de74f161cb07ad74e72ee28bfad228f4cce3bb4 # v1.0.0
+        uses: Heapy/setup-ktc-plugins@4893aa20ba97c212e9b9bdad99a3cac861b8c611 # v1.0.1
         with:
           sync: false
       - name: Install Node
@@ -81,7 +81,7 @@ jobs:
         if: matrix.platform != 'linuxArm64'
         run: npm ci --prefix webui
       - name: Set up the Kotlin toolchain
-        uses: Heapy/setup-ktc@e0a603c477110083db0b44f302deb188d4991ea0 # v1.1.0
+        uses: Heapy/setup-ktc@3ff82d156e51f2a9a5f6d64efe12c3edb7640127 # v1.1.2
         with:
           version: auto
       # Keep this literal in sync with gradle/libs.versions.toml.
@@ -107,7 +107,7 @@ jobs:
       # ktc-check builds first: browser tests execute the separately linked webuicheck binary.
       - name: Build and test on the compiler host
         if: matrix.platform != 'linuxArm64'
-        uses: Heapy/ktc-check@2f2dea35c8738d5c14446c56fe23da2d37aa1796 # v1.1.1
+        uses: Heapy/ktc-check@d6d2391888da727096f7c894ca22582cd5b934e0 # v1.1.3
         with:
           checks: tests
           platforms: ${{ matrix.platform }}, jvm
